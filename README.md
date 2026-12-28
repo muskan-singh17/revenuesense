@@ -13,11 +13,11 @@ Businesses need sales estimates to plan budgets, stock and staffing. Manual gues
 - [ ] Data cleaning
 - [ ] 30/60 day forecast using Random Forest
 - [ ] Error check (MAE) against a naive baseline
-- [ ] AI API explanation of the forecast
+- [ ] Google Gemini API explanation of the forecast
 - [ ] Dashboard with saved datasets
 
 ## Tech Stack
-Python, Flask, SQLite, Pandas, Scikit-learn, AI API, HTML, CSS, JavaScript, Bootstrap, Chart.js
+Python, Flask, SQLite, Pandas, Scikit-learn, Google Gemini API, React, Vite, Tailwind CSS, Chart.js
 
 ## Dataset
 UCI Online Retail II
