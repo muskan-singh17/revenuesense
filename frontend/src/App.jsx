@@ -1,26 +1,26 @@
-import { BrowserRouter } from 'react-router-dom'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import Card from './components/Card'
 import Footer from './components/Footer'
-
-const features = [
-  ['Upload Data', 'Add your sales CSV file'],
-  ['View Forecast', 'See the next 30 to 60 days'],
-  ['AI Explanation', 'Gemini explains in plain words'],
-]
+import Home from './pages/Home'
+import Dashboard from './pages/Dashboard'
+import About from './pages/About'
+import Login from './pages/Login'
 
 export default function App() {
   return (
     <BrowserRouter>
-      <Navbar />
-      <Hero />
-      <section className="grid gap-6 md:grid-cols-3 px-6 py-12 max-w-6xl mx-auto">
-        {features.map(([title, text]) => (
-          <Card key={title} title={title} description={text} />
-        ))}
-      </section>
-      <Footer />
+      <div className="min-h-screen flex flex-col">
+        <Navbar />
+        <main className="flex-1">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/dashboard" element={<Dashboard />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/login" element={<Login />} />
+          </Routes>
+        </main>
+        <Footer />
+      </div>
     </BrowserRouter>
   )
 }
